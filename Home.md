@@ -10,4 +10,4 @@ The name "TINU" (TINU is not Unibe--t) was chosen, because the creator of the pr
 [Tutorial coming soon]
 
  - Frequently asked questions:
- [FAQs coming soon]
+ https://github.com/ITzTravelInTime/TINU/wiki/FAQs
