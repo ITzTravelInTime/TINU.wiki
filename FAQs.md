@@ -2,7 +2,7 @@
 
 Answers to question frequently asked about TINU:
 
- - **What do I need to use to use TINU?** To use TINU you need a machine or a virtual machine that does runs Mac OS X Yosemite 10.10.0 or a more recent version of Mac OS X/macOS, a 8 gb or bigger USB thumb drive or a partition of at least 8gb (must be inside a drive the uses GUID partition table), and a copy of a Mac OS X/macOS installer app downloaded from the App Store, inside the /Applications folder or in the root of a storage device connected to the system.
+ - **What do I need to use to use TINU?** To use TINU you need a machine or a virtual machine that does runs Mac OS X Yosemite 10.10.0 or a more recent version of Mac OS X/macOS, a 8 gb or bigger USB thumb drive or a partition of at least 8gb (must be inside a drive that uses the GUID partition table), and a copy of a Mac OS X/macOS installer app downloaded from the App Store, inside the /Applications folder or in the root of a storage device connected to the system.
 
  - **Which are the versions of the Mac OS X/macOS installer app that can be used to create an install media?** TINU can create macOS install medias from Mavericks up to the latest ones, inducing also beta and newly released installers, to work with TINU the installer app must contain it's original "createinstallmedia" script into it's Resources folder, and also all the other files inside of it should be the original files of the app.
 
