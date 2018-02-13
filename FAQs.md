@@ -18,6 +18,8 @@ Answers to question frequently asked about TINU:
 
  - **Why can't I use TINU on Mavericks and older versions of mac?** You can't use it on old Mac OS X versions because TINU is developed in swift and proper swift support is present only from Yosemite, TINU is also focused to support recent releases of mac.
 
+ - **Can I use TINU on 32 bit systems like older Macs?** No you can't because TINU is made in swift, which can be used to make only 64 bit apps on the mac platform, TINU does requre Yosemite to work, because it needs some fetures from the system which have been added in Yosemite, this app is developed with future proofing in mind more than retrocompatibility. 
+
  - **TINU seems to take a lot of time to complete the install media creation process, is it normal? can I stop it? ** It's not TINU's fault, TINU does simply launches the createinstallmedia executable and then waits for it to finish his work, the process may take from 10 to 50 minutes, depending on tings like the amount of data that has to be copied to the install media, speed of drives used and of the current machine and other factors, just leave the TINU window to work and everything will go right, so it's better do not try to hide or miniutarize it.
 
  - **Why I can't hide, miniaturize or close the TINU window while the install media creation is in progress?** This things have been blocked to prevent the install media creation process from crashing and guarantee that the process will go right.
