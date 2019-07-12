@@ -6,7 +6,7 @@ Answers to question frequently asked about TINU:
 
  - **Which are the versions of the Mac OS X/macOS installer app that can be used to create a bootable macOS installer?** TINU can create macOS install medias from Mavericks up to the latest macOS versions, inducing also beta and newly released installers, to work with TINU the installer app must contain it's original "createinstallmedia" executable into it's Resources folder, and also all the other files inside of the app should be the original files of the app.
 
- - **Why can't I use TINU to create installers of Mac OS X Mountain Lion and older?** You can't use such old versions of Mac OS X to create bootale installers with TINU because those versions don't support the "createinstallmedia" method for the creation of bootable installers, TINU has been designed to use only this method for creation of bootable installers.
+ - **Why can't I use TINU to create installers of Mac OS X Mountain Lion and older?** You can't use such old versions of Mac OS X to create bootale installers with TINU because those versions don't support the "createinstallmedia" method for the creation of bootable installers, TINU has been designed to use only this method for creation of bootable installers, and also this app aims to be future proof rather than backwards compatible with such old versions.
 
  - **Will a bootale macOS installer created with TINU work on a real mac?** Yes it will, because TINU uses the "createinstallmedia" method that is actually the official method that is recomended by apple for the creation of bootale installers.
 
@@ -26,13 +26,13 @@ Answers to question frequently asked about TINU:
 
  - **Why can't I use TINU on Mavericks and older versions of mac?** You can't use TINU on old Mac OS X versions because it needs some features which have been introduced in Mac OS X Yosemite.
 
- - **Can I use TINU on 32 bit systems like older Macs?** No you can't because TINU is made in swift, which can be used to make only 64 bit apps on the mac platform, and also TINU does requre Yosemite to work, which is an os which requires a 64 bit machine. 
+ - **Can I use TINU on 32 bit systems or PPC systems like older Macs?** No you can't because TINU is made in Swift, which can be used to make only 64 bit intel apps on the mac platform, and also TINU does requre Yosemite to work, which is an os which requires a 64 bit intel machine. 
 
  - **TINU seems to take a lot of time to complete the bootable macOS installer creation process, is it normal? can I stop it? ** It's basically not TINU's fault, TINU does simply launch the "createinstallmedia" executable and then waits for it to finish his work, the process may take several minutes or hours in some rare cases, depending on tings like the amount of data that has to be copied, speed of drives and storage devices involved and the performance of the machine used, but we suggest to just leave the TINU window to his work and everything will go right, so it's better do not try to hide or miniutarize it, but to let it do it's job, and TINU is designed to let the user to know if there are any erros, so in case it detects errors you will know it.
 
  - **Why I can't hide, miniaturize or close the TINU window while the creation of the bootale macOS installer is in progress?** Those things have been blocked to prevent the creation process from crashing or not working properly and to guarantee that the process will go right.
 
- - **Why does TINU asks me for the password 2 times?** It's a safety measure, because for first thing the app needs make sure that it's used by the machine owner using system libraries, and then it needs authorization to use the "sudo" command to launch the "createinstallmedia". Do not worry, your password is safe, security measures has been token to keep the system credentials safe, also we suggest to trust only official releases of the app and not third party ones made from the source code that may potentially stole the credentials and use them to hack your system.
+ - **Why does TINU asks me for the password multiple times?** Because TINU performs a series of tasks which requires administrator priviledges and they way they are implemented doesn't allow TINU to keep those priviladges for itself or for other tasks which requires them (this is also done for security reasons and for user awareness). The tasks performed by TINU which requires special access are: Mounting and unmounting partitions and drives (including EFI partitions), closing processes (opened apps which can interfear with TINU or other installer creations which are running on the computer or canceling the currrent installer creation process) and creating installers.
 
  - **I am having problems opening the app** Try to open with right click->open on the app's icon and make sure that you are using the official latest release of the app, that you are using a supported version of Mac OS X/macOS, an admin account on the current machine, also check security and anti virus options of the system, which some times may block this kind of app.
 
@@ -44,4 +44,4 @@ Answers to question frequently asked about TINU:
 
  - **Can I use source code from TINU in my own project?** Yes you can, but make sure to respect terms and conditions of the GNU GPL v3 license used for this project.
 
- - **The usage of this app is causing me software or hardware problems** The TINU developer and affiliates/contributors do not takes any responsibility for that, you are responsible for what you do with this app and with your machine and also for any damage can happen while using this software or the source code, for any problem open an issue in the bugs section.
+ - **The usage of this app is causing me software or hardware problems** The TINU developer and affiliates/contributors do not takes any responsibility for that, you are responsible for what you do with this app and with your machine and also for any damage that can happen while using this software or the source code, for any problem open an issue in the bugs section.
