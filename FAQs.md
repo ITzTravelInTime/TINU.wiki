@@ -36,6 +36,8 @@ Answers to question frequently asked about TINU:
 
  - **I am having problems opening the app** Try to open with right click->open on the app's icon and make sure that you are using the official latest release of the app, that you are using a supported version of Mac OS X/macOS, an admin account on the current machine, also check security and anti virus options of the system, which some times may block this kind of app.
 
+- **The installer creation process fails on macOS Catalina, why?** The installer creation process makes uses of some apple scripts (like what you use to program the automator stuff) to get the necessary administrator privileges to execute the installer creation process corectly, those apple scrits are now somewhat broken on macOS Catalina and so those will not work unless the SIP (system integrity protection) is disabled, so disabling the SIP will allow you to successfully complete the installer creation process, a new solution is in the works to try to fix this.
+
  - **I am having some bugs or problems, what can I do?** if you can't find the solution to your problem open a bug request on this GitHub repo and specify as most things you can of your system, the installer app, the version of TINU, mac os version, etc ..., more details will help us to solve the issue.
 
  - **I have an idea or a suggestion for this app** Send and email to the app's developer at piecaruso97@gmail.com, or reply here on GitHub
