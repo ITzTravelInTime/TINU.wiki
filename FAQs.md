@@ -42,7 +42,7 @@ Answers to question frequently asked about TINU:
 
  - **I have an idea or a suggestion for this app** Send and email to the app's developer at piecaruso97@gmail.com, or reply here on GitHub
 
- - **Can I re-host the download or the source code of this program?** Yes you can, but we recommend to our users to trust only original releases here on this repo, if you thing your changes are relevant create a fork with your changes and then request the developers to apply your changes.
+ - **Can I re-host the download or the source code of this program?** Yes you can, but we recommend to our users to trust only original releases here on this repo, if you think your changes are relevant create a fork with your changes and then request the developers to apply your changes.
 
  - **Can I use source code from TINU in my own project?** Yes you can, but make sure to respect terms and conditions of the GNU GPL v3 license used for this project.
 
